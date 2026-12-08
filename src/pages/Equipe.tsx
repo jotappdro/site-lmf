@@ -104,12 +104,6 @@ const Equipe = () => {
       linkedin: "https://www.linkedin.com/in/felipe-iglesias-teixeira-2765a1411/"
     },
     {
-      nome: "Guilherme Caruso",
-      cargo: "Pessoas",
-      foto: "lovable-uploads/ab9ff390-7468-4e32-8d85-276c19adf060.png",
-      linkedin: "https://www.linkedin.com/in/guilherme-rh-caruso/"
-    },
-    {
       nome: "João Guimarães",
       cargo: "Prod. de Conteúdo",
       foto: "lovable-uploads/joao-guimaraes.jpeg",
