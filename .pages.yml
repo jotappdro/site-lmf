@@ -47,6 +47,14 @@ media:
     extensions: [jpg, jpeg, png, webp]
     rename: safe
     maxsize: 5MB
+  - name: videos
+    label: Vídeos
+    icon: File01
+    input: public/videos
+    output: /videos
+    extensions: [mp4, webm]
+    rename: safe
+    maxsize: 20MB
 
 settings:
   commit:
@@ -257,9 +265,15 @@ content:
             required: true
           - name: foto
             label: Foto de fundo
+            description: Aparece quando não há vídeo e enquanto o vídeo carrega.
             type: image
             required: true
             options: { media: paginas }
+          - name: video
+            label: Vídeo de fundo (opcional)
+            description: "Em MP4, com até 20 MB. De preferência deitado, curto e leve. Toca sem som e se repete. Para voltar para a foto, tire o vídeo daqui."
+            type: file
+            options: { media: videos }
       - name: sobre
         label: Sobre a LMF
         type: object

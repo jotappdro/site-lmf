@@ -1,6 +1,9 @@
 import { ArrowDown } from "lucide-react";
 import conteudo from "@/content/inicio.json";
 
+// O vídeo é opcional. Sem ele, ou para quem pediu menos movimento no aparelho, aparece a foto.
+const { foto, video }: { foto: string; video?: string } = conteudo.topo;
+
 const Hero = () => {
 
   return (
@@ -12,9 +15,21 @@ const Hero = () => {
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `url("${conteudo.topo.foto}")`,
+          backgroundImage: `url("${foto}")`,
         }}
       />
+      {video && (
+        <video
+          key={video}
+          src={video}
+          autoPlay
+          muted
+          loop
+          playsInline
+          aria-hidden="true"
+          className="absolute inset-0 w-full h-full object-cover motion-reduce:hidden"
+        />
+      )}
 
       {/* FRASE — centralizada verticalmente, na parte direita */}
       <div className="absolute top-[140px] sm:top-1/2 right-4 sm:right-6 lg:right-[10%] z-30 flex items-start sm:items-center">
