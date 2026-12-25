@@ -26,7 +26,13 @@ const mesmaPessoa = (a: Pessoa, b: Pessoa) =>
 const alumni = [
   ...cadastrados,
   ...equipe.filter((membro) => !cadastrados.some((pessoa) => mesmaPessoa(membro, pessoa))),
-].sort((a, b) => a.nome.localeCompare(b.nome));
+]
+  // Quem está sem LinkedIn no Alumni usa o que está na Equipe.
+  .map((pessoa) => ({
+    ...pessoa,
+    linkedin: pessoa.linkedin || equipe.find((membro) => mesmaPessoa(membro, pessoa))?.linkedin,
+  }))
+  .sort((a, b) => a.nome.localeCompare(b.nome));
 
 const Alumni = () => {
   return (
