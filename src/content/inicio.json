@@ -1,0 +1,124 @@
+{
+  "topo": {
+    "frase": "There is no elevator to success,\nyou have to take the stairs",
+    "foto": "/imagens/paginas/foto-do-topo.png"
+  },
+  "inscricoes": {
+    "abertas": false,
+    "texto": "INSCREVA-SE PARA O PS 2026.1",
+    "link": "https://docs.google.com/forms/d/e/1FAIpQLSdPzPGg2Za7n26GFh6zO7vtU3sL3qOdMGkWd6KwnsGEePD1Fw/viewform?usp=header"
+  },
+  "sobre": {
+    "titulo": "A LMF PUC-RIO",
+    "paragrafos": [
+      "Fundada em 2015, a Liga de Mercado Financeiro PUC-Rio tem como propósito atuar como uma ponte entre o meio acadêmico e o mercado financeiro, aproximando os estudantes da vivência prática dessa carreira. Desde então, temos consolidado uma sólida relação com o mercado, evidenciada por visitas a instituições financeiras, participação em competições e organização de eventos com renomados profissionais da área.",
+      "Por meio dessas experiências, buscamos preparar nossos associados para **identificar suas áreas de interesse** e **conquistar as melhores oportunidades no mercado**."
+    ]
+  },
+  "missao": "Imergir totalmente o aluno da PUC-Rio no Mercado Financeiro para que alcance seu máximo potencial, suplementando o ensino fora da sala de aula e preparando-o para o mercado de trabalho.",
+  "visao": "Tornar-se uma Organização Estudantil sólida e respeitada no ambiente universitário nacional, e também no mercado de trabalho.",
+  "valores": [
+    "Autonomia",
+    "Excelência",
+    "Igualdade",
+    "Meritocracia"
+  ],
+  "numeros": {
+    "ex_associados": 200,
+    "gestoras": 100
+  },
+  "atividades": [
+    {
+      "titulo": "Semana de Mercado Financeiro (SMF)",
+      "descricao": "A Semana de Mercado Financeiro é o principal evento da LMF PUC-Rio, reunindo grandes nomes do setor para palestras presenciais nos auditórios da PUC-Rio. Na última edição, contamos com 12 encontros e o apoio de patrocinadores como Icatu Vanguarda, Opportunity, TRUXT, Vinci Compass, Sharp Capital e JGP. Já participaram nomes de destaque como Diogo Guillen, Florian Bartunek, Bruno Coutinho, Guilherme Aché, entre outros, oferecendo aos alunos uma imersão direta com líderes do mercado.",
+      "foto": "/imagens/paginas/semana-de-mercado-financeiro-smf.png"
+    },
+    {
+      "titulo": "Visitas a casas do mercado financeiro",
+      "descricao": "Como parte de nossa iniciativa de aproximação com o mercado financeiro, realizamos visitas às principais casas de investimento do país. Já estivemos na BB Asset, Vinci Compass, Polo Capital, SPX, JGP, Squadra, Turim e Leblon Equities, proporcionando aos nossos membros a oportunidade de conhecer de perto o funcionamento dessas instituições, interagir com profissionais da área e aprofundar seus conhecimentos sobre o setor.",
+      "foto": "/imagens/paginas/visitas-a-casas-do-mercado-financeiro.png"
+    },
+    {
+      "titulo": "Aulas mensais para os associados",
+      "descricao": "Nossas aulas mensais são uma iniciativa que promove a troca direta com o mercado. Recebemos profissionais de diferentes instituições na PUC-Rio para ministrar aulas sobre temas técnicos, desenvolvimento de soft skills ou debates sobre carreira. Já abordamos temas como M&A e PMI (com a Visagio), macroeconomia (RPS Capital), perspectivas econômicas (Vinci Compass) e crédito (BOCOM BBM), sempre conectando teoria à prática com quem vive o dia a dia do mercado.",
+      "foto": "/imagens/paginas/aulas-mensais-para-os-associados.png"
+    },
+    {
+      "titulo": "Imersão em São Paulo",
+      "descricao": "Realizamos anualmente uma imersão em São Paulo com o objetivo de fortalecer os laços com importantes instituições do mercado financeiro. Durante a viagem, nossos membros têm a oportunidade de visitar e interagir com grandes players do setor, como BTG Pactual, Santander, Bradesco Asset, Itaú Equity Research, Legacy Capital e LAD Capital, ampliando sua visão sobre o mercado e construindo conexões relevantes para o futuro profissional.",
+      "foto": "/imagens/paginas/imersao-em-sao-paulo.png"
+    },
+    {
+      "titulo": "Curso de capacitação",
+      "descricao": "O Curso de Capacitação é uma etapa fundamental do processo de formação dos nossos trainees. Com mais de 40 horas de aulas ao longo do período, o curso de capacitação oferece uma base sólida em temas essenciais para o mercado financeiro, como Renda Variável, Renda Fixa, Matemática Financeira, Valuation, Fundos Quantitativos, Crédito, Análise Competitiva, entre outros.",
+      "foto": "/imagens/paginas/curso-de-capacitacao.png"
+    },
+    {
+      "titulo": "LMF Cast",
+      "descricao": "O LMF Cast é o podcast oficial da Liga de Mercado Financeiro da PUC-Rio e mais uma ponte entre universidade e mercado. Com convidados de destaque, como Gustavo Franco (ex-presidente do Banco Central) e Marcos Mollica (Opportunity), o programa compartilha trajetórias, visões de mercado e aprendizados valiosos diretamente com estudantes e entusiastas do setor.",
+      "foto": "/imagens/paginas/lmf-cast.png"
+    }
+  ],
+  "parceiros": [
+    {
+      "nome": "B3",
+      "logo": "/imagens/logos/b3.png",
+      "logo_comprido": false
+    },
+    {
+      "nome": "BTG Pactual",
+      "logo": "/imagens/logos/btg-pactual.png",
+      "logo_comprido": false
+    },
+    {
+      "nome": "Charles River",
+      "logo": "/imagens/logos/charles-river.png",
+      "logo_comprido": true
+    },
+    {
+      "nome": "Constellation Asset Management",
+      "logo": "/imagens/logos/constellation-asset-management.png",
+      "logo_comprido": true
+    },
+    {
+      "nome": "Icatu Vanguarda",
+      "logo": "/imagens/logos/icatu-vanguarda.png",
+      "logo_comprido": true
+    },
+    {
+      "nome": "JGP Asset Management",
+      "logo": "/imagens/logos/jgp-asset-management.png",
+      "logo_comprido": true
+    },
+    {
+      "nome": "Opportunity",
+      "logo": "/imagens/logos/opportunity.png",
+      "logo_comprido": true
+    },
+    {
+      "nome": "Sharp Capital",
+      "logo": "/imagens/logos/sharp-capital.png",
+      "logo_comprido": false
+    },
+    {
+      "nome": "Squadra Investimentos",
+      "logo": "/imagens/logos/squadra-investimentos.png",
+      "logo_comprido": true
+    },
+    {
+      "nome": "Tenax Capital",
+      "logo": "/imagens/logos/tenax-capital.png",
+      "logo_comprido": false
+    },
+    {
+      "nome": "Truxt Investimentos",
+      "logo": "/imagens/logos/truxt-investimentos.png",
+      "logo_comprido": false
+    },
+    {
+      "nome": "Vinci Compass",
+      "logo": "/imagens/logos/vinci-compass.png",
+      "logo_comprido": false
+    }
+  ]
+}

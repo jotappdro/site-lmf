@@ -1,0 +1,209 @@
+{
+  "titulo": "Semana de Mercado Financeiro",
+  "subtitulo": "O maior evento de mercado financeiro da PUC-Rio, reunindo estudantes, profissionais e empresas para discussões sobre o futuro do setor",
+  "logo": "/imagens/paginas/logo-smf-2026.png",
+  "descricao": "A **Semana de Mercado Financeiro PUC-Rio** é um evento totalmente gratuito que reúne renomados profissionais da área. Sua grande missão é imergir os alunos universitários no mundo das finanças, promovendo, assim, a democratização deste conhecimento.",
+  "patrocinadores": [
+    {
+      "nome": "Icatu Vanguarda",
+      "logo": "/imagens/logos/icatu-vanguarda-2.png",
+      "altura": 80
+    },
+    {
+      "nome": "Sharp Capital",
+      "logo": "/imagens/logos/sharp-capital.png",
+      "altura": 70
+    },
+    {
+      "nome": "TRUXT",
+      "logo": "/imagens/logos/truxt-investimentos.png",
+      "altura": 60
+    },
+    {
+      "nome": "Vinci Compass",
+      "logo": "/imagens/logos/vinci-compass.png",
+      "altura": 70
+    },
+    {
+      "nome": "Opportunity",
+      "logo": "/imagens/logos/opportunity-2.png",
+      "altura": 70
+    },
+    {
+      "nome": "Aware Investments",
+      "logo": "/imagens/logos/aware-investments.png",
+      "altura": 70
+    }
+  ],
+  "inscricoes": {
+    "abertas": true,
+    "titulo": "As inscrições estão abertas!",
+    "texto": "Garanta sua vaga nos painéis pelo formulário. Entrada gratuita e vagas limitadas.",
+    "link": "https://forms.gle/vbXnphbKnomTA8wd8"
+  },
+  "programacao": {
+    "titulo": "Inscreva-se nos Painéis da SMF 2026",
+    "dias": [
+      {
+        "dia": "Segunda-feira (17/08)",
+        "paineis": [
+          {
+            "horario": "11h00",
+            "titulo": "Navegando a Gestão Patrimonial e o Empreendedorismo no Brasil",
+            "participantes": [
+              "Alex Silva (Sócio Aware Investments)",
+              "Armando Ahmed (Fundador e presidente Drogaria Venancio)"
+            ]
+          },
+          {
+            "horario": "13h30",
+            "titulo": "O Mercado de Ações Brasileiro",
+            "participantes": [
+              "Guilherme Aché (Sócio-fundador Squadra)",
+              "Florian Bartunek (Sócio-fundador e CIO Constellation)"
+            ]
+          }
+        ]
+      },
+      {
+        "dia": "Terça-feira (18/08)",
+        "paineis": [
+          {
+            "horario": "11h00",
+            "titulo": "Como Pensam Gestores de Ações",
+            "participantes": [
+              "Marcelo Clark (Sócio e Gestor da Sharp Capital)",
+              "Philippe Perdigão (Sócio-fundador Atta Partners)"
+            ]
+          },
+          {
+            "horario": "14h00",
+            "titulo": "O Cenário Macroeconômico Global e Local",
+            "participantes": [
+              "Bruno Coutinho (Sócio-fundador e gestor Mar Asset)",
+              "João Landau (Sócio-fundador e gestor Vista Capital)"
+            ]
+          },
+          {
+            "horario": "17h00",
+            "titulo": "Perspectivas e Cenário de Private Equity no Brasil",
+            "participantes": [
+              "Rodrigo Marvão (Sócio de Private Equity Opportunity)"
+            ]
+          }
+        ]
+      },
+      {
+        "dia": "Quarta-feira (19/08)",
+        "paineis": [
+          {
+            "horario": "11h00",
+            "titulo": "Investimento em Infraestrutura no Brasil",
+            "participantes": [
+              "Rodrigo Rocha (Partner Vinci Compass)",
+              "Larissa Lima (Associate Vinci Compass)"
+            ]
+          },
+          {
+            "horario": "14h00",
+            "titulo": "Filosofias de Investimento no Brasil",
+            "participantes": [
+              "Bruno Garcia (Sócio-fundador e CIO Truxt Investimentos)",
+              "Jander Medeiros (Sócio Truxt Investimentos)"
+            ]
+          }
+        ]
+      },
+      {
+        "dia": "Quinta-feira (20/08)",
+        "paineis": [
+          {
+            "horario": "11h00",
+            "titulo": "Futuro do Crédito Privado no Brasil",
+            "participantes": [
+              "Antonio Corrêa (Gestor de Crédito da Icatu Vanguarda)"
+            ]
+          },
+          {
+            "horario": "14h00",
+            "titulo": "Value Investing: Investindo no Longo Prazo",
+            "participantes": [
+              "Bruno Rapparini (Sócio Dynamo)",
+              "Fernando Pires (Sócio Dynamo)"
+            ]
+          }
+        ]
+      },
+      {
+        "dia": "Sexta-feira (21/08)",
+        "paineis": [
+          {
+            "horario": "11h30",
+            "titulo": "Estratégias de Crédito: do High Grade ao Special Situations",
+            "participantes": [
+              "Rafael Fritsch (CIO Root Capital)",
+              "Luan Reis (Sócio Root Capital)"
+            ]
+          },
+          {
+            "horario": "15h00",
+            "titulo": "Os Rumos da Economia Brasileira e o Fluxo Global de Capitais",
+            "participantes": [
+              "Daniel Bassan (Country Head Brazil e Regional Head Latin America UBS)",
+              "Solange Srour (Head of Brazil Macroeconomics UBS)"
+            ]
+          },
+          {
+            "horario": "18h30",
+            "titulo": "Trajetória de Carreira: Como Comandar as Maiores Empresas do Brasil",
+            "participantes": [
+              "Luis Guimarães (Sócio Globo Ventures)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "edicoes": [
+    {
+      "edicao": "1ª SMF – 2018",
+      "paineis": "Mais de 16 painéis.",
+      "patrocinio": "Patrocinado pela Genial Investimentos, Ipanema Ventures e JGP."
+    },
+    {
+      "edicao": "2ª SMF – 2019",
+      "paineis": "9 painéis.",
+      "patrocinio": "Patrocinado pela Brasil Plural, Genial Investimentos, H.I.G, Icatu Vanguarda e JGP."
+    },
+    {
+      "edicao": "3ª SMF – 2020",
+      "paineis": "18 painéis realizados 100% online.",
+      "patrocinio": "Patrocinado pela Giant Steps, Icatu Vanguarda e JGP."
+    },
+    {
+      "edicao": "4ª SMF – 2021",
+      "paineis": "13 painéis realizados 100% online.",
+      "patrocinio": "Patrocinado pela Icatu Vanguarda, JGP e Opportunity."
+    },
+    {
+      "edicao": "5ª SMF – 2022",
+      "paineis": "11 painéis realizados presencialmente e online.",
+      "patrocinio": "Patrocinado pela Bahia Asset, Icatu Vanguarda, JGP, Opportunity e Vinci Partners."
+    },
+    {
+      "edicao": "6ª SMF – 2023",
+      "paineis": "13 painéis realizados.",
+      "patrocinio": "Patrocinado pela B3, BTG Pactual, JGP, Opportunity, TRUXT e Vinci Partners."
+    },
+    {
+      "edicao": "7ª SMF – 2024",
+      "paineis": "12 painéis realizados.",
+      "patrocinio": "Patrocinado pela Icatu Vanguarda, JGP, Opportunity, Sharp, TRUXT e Vinci Partners."
+    },
+    {
+      "edicao": "8ª SMF – 2025",
+      "paineis": "18 painéis realizados.",
+      "patrocinio": "Patrocinado pela Icatu Vanguarda, Sharp, TRUXT e Vinci Compass."
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import conteudo from '@/content/inicio.json';
+import { TextoComDestaque } from '@/lib/conteudo';
 
 const About = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -17,93 +18,9 @@ const About = () => {
   };
 
   const carouselSlides = [
-    {
-      id: 'about',
-      title: 'NOSSA MISSÃO',
-      rightContent: {
-        type: 'text',
-        content: 'Imergir totalmente o aluno da PUC-Rio no Mercado Financeiro para que alcance seu máximo potencial, suplementando o ensino fora da sala de aula e preparando-o para o mercado de trabalho.'
-      },
-      leftContent: {
-        type: 'stats',
-        stats: [
-          {
-            number: calculateYearsSinceFoundation(),
-            prefix: 'Há ',
-            suffix: ' anos',
-            description: 'construindo parcerias com o mercado financeiro'
-          },
-          {
-            number: 200,
-            prefix: '+',
-            description: 'ex-associados formam nossa Rede Alumni'
-          },
-          {
-            number: 100,
-            prefix: '+',
-            description: 'gestoras e bancos contam com a representatividade da LMF PUC-Rio'
-          }
-        ]
-      }
-    },
-    {
-      id: 'vision',
-      title: 'NOSSA VISÃO',
-      rightContent: {
-        type: 'text',
-        content: 'Tornar-se uma Organização Estudantil sólida e respeitada no ambiente universitário nacional, e também no mercado de trabalho.'
-      },
-      leftContent: {
-        type: 'stats',
-        stats: [
-          {
-            number: calculateYearsSinceFoundation(),
-            prefix: 'Há ',
-            suffix: ' anos',
-            description: 'construindo parcerias com o mercado financeiro'
-          },
-          {
-            number: 200,
-            prefix: '+',
-            description: 'ex-associados formam nossa Rede Alumni'
-          },
-          {
-            number: 100,
-            prefix: '+',
-            description: 'gestoras e bancos contam com a representatividade da LMF PUC-Rio'
-          }
-        ]
-      }
-    },
-    {
-      id: 'values',
-      title: 'NOSSOS VALORES',
-      rightContent: {
-        type: 'values',
-        values: ['Autonomia', 'Excelência', 'Igualdade', 'Meritocracia']
-      },
-      leftContent: {
-        type: 'stats',
-        stats: [
-          {
-           number: calculateYearsSinceFoundation(),
-            prefix: 'Há ',
-            suffix: ' anos',
-            description: 'construindo parcerias com o mercado financeiro'
-          },
-          {
-            number: 200,
-            prefix: '+',
-            description: 'ex-associados formam nossa Rede Alumni'
-          },
-          {
-            number: 100,
-            prefix: '+',
-            description: 'gestoras e bancos contam com a representatividade da LMF PUC-Rio'
-          }
-        ]
-      }
-    }
+    { title: 'NOSSA MISSÃO', texto: conteudo.missao },
+    { title: 'NOSSA VISÃO', texto: conteudo.visao },
+    { title: 'NOSSOS VALORES', valores: conteudo.valores ?? [] }
   ];
   
   const nextSlide = () => {
@@ -182,8 +99,8 @@ const About = () => {
   };
 
   const animatedYears = useCountAnimation(calculateYearsSinceFoundation(), 1500);
-  const animatedAlumni = useCountAnimation(200, 1700);
-  const animatedCompanies = useCountAnimation(100, 1900);
+  const animatedAlumni = useCountAnimation(conteudo.numeros.ex_associados, 1700);
+  const animatedCompanies = useCountAnimation(conteudo.numeros.gestoras, 1900);
 
   const currentSlideData = carouselSlides[currentSlide];
 
@@ -205,14 +122,16 @@ const About = () => {
             {/* Conteúdo de texto */}
             <div className="flex-1">
               <h3 className="text-xl font-bold text-primary mb-4 tracking-wide">
-                A LMF PUC-RIO
+                {conteudo.sobre.titulo}
               </h3>
-              <p className="text-gray-600 text-lg leading-relaxed text-justify mb-4">
-                Fundada em 2015, a Liga de Mercado Financeiro PUC-Rio tem como propósito atuar como uma ponte entre o meio acadêmico e o mercado financeiro, aproximando os estudantes da vivência prática dessa carreira. Desde então, temos consolidado uma sólida relação com o mercado, evidenciada por visitas a instituições financeiras, participação em competições e organização de eventos com renomados profissionais da área.
-              </p>
-              <p className="text-gray-600 text-lg leading-relaxed text-justify">
-                Por meio dessas experiências, buscamos preparar nossos associados para <span className="font-bold text-primary">identificar suas áreas de interesse</span> e <span className="font-bold text-primary">conquistar as melhores oportunidades no mercado</span>.
-              </p>
+              {(conteudo.sobre.paragrafos ?? []).map((paragrafo, i, todos) => (
+                <p
+                  key={i}
+                  className={`text-gray-600 text-lg leading-relaxed text-justify${i < todos.length - 1 ? ' mb-4' : ''}`}
+                >
+                  <TextoComDestaque texto={paragrafo} />
+                </p>
+              ))}
             </div>
           </div>
         </div>
@@ -233,7 +152,6 @@ const About = () => {
             
             {/* Coluna Esquerda - Conteúdo Dinâmico */}
             <div className={`relative z-10 p-8 lg:p-12 flex flex-col justify-center h-full transition-all duration-500 ease-in-out ${isTransitioning ? 'opacity-0 transform translate-x-4' : 'opacity-100 transform translate-x-0'}`}>
-              {currentSlideData.leftContent.type === 'stats' && (
                 <div className="space-y-8">
                    <div>
                       <div className="text-5xl lg:text-6xl font-black text-white mb-2">
@@ -260,7 +178,6 @@ const About = () => {
                       </p>
                     </div>
                 </div>
-              )}
             </div>
 
             {/* Coluna Direita - Conteúdo Dinâmico */}
@@ -269,15 +186,15 @@ const About = () => {
                 {currentSlideData.title}
               </h3>
               
-              {currentSlideData.rightContent.type === 'text' && (
+              {currentSlideData.texto && (
                 <p className="text-white text-lg leading-relaxed text-justify">
-                  {currentSlideData.rightContent.content}
+                  {currentSlideData.texto}
                 </p>
               )}
               
-              {currentSlideData.rightContent.type === 'values' && 'values' in currentSlideData.rightContent && currentSlideData.rightContent.values && (
+              {currentSlideData.valores && (
                 <div className="flex flex-col items-center space-y-4">
-                  {currentSlideData.rightContent.values.map((value, index) => (
+                  {currentSlideData.valores.map((value, index) => (
                     <div key={index} className="text-white text-lg font-medium text-center">
                       {value}
                     </div>
