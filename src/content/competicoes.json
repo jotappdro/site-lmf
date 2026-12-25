@@ -1,0 +1,91 @@
+{
+  "titulo": "Competições",
+  "subtitulo": "Nossos membros participam regularmente de competições nacionais e internacionais, demonstrando excelência acadêmica e prática",
+  "lista_titulo": "Resultados Anteriores",
+  "lista": [
+    {
+      "nome": "Constellation Challenge 2026",
+      "resultado": "Finalistas",
+      "descricao": "Os associados João Pedro Pessoa e Pedro Cunha conquistaram a final Brasil do Constellation Challenge 2026. Dentre mais de 260 grupos participantes, a dupla se destacou com um case de investimento completo sobre a RBI (Restaurant Brands International), avançando até a etapa decisiva da competição em São Paulo.",
+      "foto": "/imagens/competicoes/constellation-challenge-2026-finalistas.jpg",
+      "enquadramento": "50"
+    },
+    {
+      "nome": "Constellation Challenge 2026",
+      "resultado": "Semifinalistas",
+      "descricao": "Os associados Eric Bittencourt e Pedro Cafasso foram selecionados entre os 25 semifinalistas do Constellation Challenge 2026. Assim como os demais participantes, desenvolveram um case de investimento sobre a RBI (Restaurant Brands International) dentre mais de 260 grupos.",
+      "foto": "/imagens/competicoes/constellation-challenge-2026-semifinalistas.jpg",
+      "enquadramento": "50"
+    },
+    {
+      "nome": "Desafio Opportunity 2025",
+      "resultado": "2º Lugar",
+      "descricao": "Os associados Carlos Eduardo Fragozo e Pedro Kottler alcançaram o segundo lugar da 4ª edição do Desafio Opportunity. Nesta edição, o case envolveu uma análise qualitativa e quantitativa da Smart Fit, culminando em uma apresentação final para uma banca formada pelos sócios do Opportunity e pelo próprio CEO da empresa, Edgard Corona.",
+      "foto": "/imagens/competicoes/desafio-opportunity-2025-2o-lugar.jpg",
+      "enquadramento": "15"
+    },
+    {
+      "nome": "Prêmio Turim 2025",
+      "resultado": "2º Lugar",
+      "descricao": "As associadas Carolina Freitas e Gabriela Musa alcançaram o segundo lugar da 8ª edição do Prêmio Turim. Nesta edição, o case do desafio foi estruturado em três frentes complementares: a tese de longevidade, escolhendo e analisando uma empresa que capturasse a tendência; a construção de um portfólio por fase de vida; e o papel do family office.",
+      "foto": "/imagens/competicoes/premio-turim-2025-2o-lugar.jpg",
+      "enquadramento": "15"
+    },
+    {
+      "nome": "Prêmio Turim 2024",
+      "resultado": "1º Lugar",
+      "descricao": "Os associados João Pedro de Souza e Maria Paula Abbade conquistaram o primeiro lugar da 7ª edição do Prêmio Turim, desenvolvendo um case baseado na seleção de investimento com base na análise de crédito da Rede D'Or.",
+      "foto": "/imagens/competicoes/premio-turim-2024-1o-lugar.png",
+      "enquadramento": "15"
+    },
+    {
+      "nome": "Constellation Challenge 2024",
+      "resultado": "Semifinalistas",
+      "descricao": "Os associados Gabriel Drubi, Julia Pareto, Pedro Bevilaqua foram selecionados entre os 20 semifinalistas do Constellation Challenge, dentre mais de 370 grupos participantes, com uma análise fundamentalista sobre a Mercado Livre.",
+      "foto": "/imagens/competicoes/constellation-challenge-2024-semifinalistas.png",
+      "enquadramento": "0"
+    },
+    {
+      "nome": "Prêmio Turim 2023",
+      "resultado": "3º Lugar",
+      "descricao": "Os associados Antonio Couto e Breno Franca garantiram o 3º lugar da competição ao analisar o impacto da inteligência artificial sobre a Adobe.",
+      "foto": "/imagens/competicoes/premio-turim-2023-3o-lugar.png",
+      "enquadramento": "20"
+    },
+    {
+      "nome": "Constellation Challenge 2023",
+      "resultado": "Semifinalistas",
+      "descricao": "Os associados Giullia Borilo, João Pedro Veiga e Manuela Baggio foram selecionados entre os 20 semifinalistas do desafio dentre mais de 400 equipes participantes, desenvolvendo uma análise fundamentalista da Arezzo&Co.",
+      "foto": "/imagens/competicoes/constellation-challenge-2023-semifinalistas.png",
+      "enquadramento": "50"
+    },
+    {
+      "nome": "Desafio JGP 2022",
+      "resultado": "2º Lugar",
+      "descricao": "O Fundo formado por Carolina Blank, Eduardo Berardo, Juliana Soska, Pedro Acioli, Rafael Werneck, Rodrigo Tavares obteve a segunda colocação geral do desafio, levando em consideração rendimento, risco e apresentação para sócios da JGP.",
+      "foto": "/imagens/competicoes/desafio-jgp-2022-2o-lugar.png",
+      "enquadramento": "50"
+    },
+    {
+      "nome": "Constellation Challenge 2020",
+      "resultado": "Semifinalistas",
+      "descricao": "Os associados Isadora Valle, Luiz Leonardos e Ragnar Chaves foram selecionados entre os 20 semifinalistas do desafio dentre mais de 350 equipes participantes, desenvolvendo uma análise fundamentalista da Stone.",
+      "foto": "/imagens/competicoes/constellation-challenge-2020-semifinalistas.png",
+      "enquadramento": "0"
+    },
+    {
+      "nome": "BTG Experience 2017",
+      "resultado": "1º Lugar",
+      "descricao": "Os associados Davi Gusmão, João Pedro Aquino, Luisa Brandão e Vitor Schmidt garantiram o primeiro lugar do BTG Experience 2017, dentre mais de 400 participantes.",
+      "foto": "/imagens/competicoes/btg-experience-2017-1o-lugar.png",
+      "enquadramento": "50"
+    },
+    {
+      "nome": "Desafio JGP 2017",
+      "resultado": "1º Lugar",
+      "descricao": "O Fundo PUC, formado pelos membros Frederico Coelho, Ingo Seclkmenn, João Paulo Carvalho, João Rafael Santillo, Lucas Molter, Luiz Felipe Bolonhez, Maria Beatriz Pedrosa, Matheus Liberato, Pedro Bustamante e Rodrigo Rocha, obteve o melhor resultado geral da competição, levando em conta o rendimento durante o período do Desafio, métricas de risco e apresentação final para sócios da JGP.",
+      "foto": "/imagens/competicoes/desafio-jgp-2017-1o-lugar.png",
+      "enquadramento": "50"
+    }
+  ]
+}

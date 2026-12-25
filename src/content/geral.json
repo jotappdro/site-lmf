@@ -1,0 +1,26 @@
+{
+  "foto_topo": "/imagens/paginas/foto-do-topo.png",
+  "equipe": {
+    "titulo": "Nossa Equipe",
+    "subtitulo": "Conheça os membros dedicados da Liga de Mercado Financeiro da PUC-Rio"
+  },
+  "alumni": {
+    "titulo": "Alumni",
+    "subtitulo": "Conheça os ex-membros da Liga de Mercado Financeiro PUC-Rio e suas trajetórias profissionais"
+  },
+  "artigos": {
+    "titulo": "Artigos",
+    "subtitulo": "Análises e insights sobre o mercado financeiro escritos pelos membros da Liga"
+  },
+  "rodape": {
+    "endereco": "Rua Marquês de São Vicente, 225 – Gávea, Rio de Janeiro – RJ",
+    "email": "lmfpucrio@gmail.com",
+    "copyright": "Copyright © 2025 LMF PUC-Rio · Todos os direitos reservados"
+  },
+  "redes": {
+    "instagram": "https://www.instagram.com/lmfpucrio/",
+    "linkedin": "https://www.linkedin.com/company/liga-de-mercado-financeiro-puc-rio/posts/?feedView=all",
+    "youtube": "https://www.youtube.com/@ligademercadofinanceiropuc9171",
+    "spotify": "https://open.spotify.com/show/2PyAm8MYxUzX4snUoroP2X"
+  }
+}

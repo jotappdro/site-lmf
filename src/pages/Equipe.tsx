@@ -3,187 +3,37 @@ import Footer from '@/components/Footer';
 import PageHeader from '@/components/PageHeader';
 import { Card, CardContent } from '@/components/ui/card';
 import { Linkedin } from 'lucide-react';
+import geral from '@/content/geral.json';
+
+interface Membro {
+  nome: string;
+  cargo: string;
+  grupo: string;
+  ordem?: number;
+  foto: string;
+  linkedin?: string;
+}
+
+// Cada pessoa é um arquivo em src/content/equipe, editado pelo painel (.pages.yml).
+const membros = Object.values(
+  import.meta.glob<Membro>('../content/equipe/*.json', { eager: true, import: 'default' })
+);
 
 const Equipe = () => {
-  // Removendo a / do início de cada caminho de foto, agora já sei que funciona
-  const gestao = [
-    {
-      nome: "Carolina Freitas",
-      cargo: "Presidente",
-      foto: "lovable-uploads/foto_nova_Carolina_Freitas.jpg",
-      linkedin: "https://www.linkedin.com/in/carolina-freitas-423863364/"
-    },
-    {
-      nome: "Pedro Cunha",
-      cargo: "Vice-Presidente e Head Equity",
-      foto: "lovable-uploads/pedro-cunha.jpeg",
-      linkedin: "https://www.linkedin.com/in/pedro-menezes-carneiro-da-cunha-826145363/"
-    }
-  ];
+  const doGrupo = (grupo: string) =>
+    membros
+      .filter((m) => m.grupo === grupo)
+      .sort((a, b) => (a.ordem ?? 99) - (b.ordem ?? 99) || a.nome.localeCompare(b.nome));
+  const gestao = doGrupo('Gestão');
+  const associadosSeniors = doGrupo('Associados Sêniors');
+  const associadosJuniors = doGrupo('Associados Júniors');
 
-  const associadosSeniors = [
-    {
-      nome: "Bruna Almeida",
-      cargo: "Diretora de Pessoas",
-      foto: "lovable-uploads/fb838500-0d65-44cc-9880-998821329c95.png",
-      linkedin: "https://www.linkedin.com/in/bruna-almeida-a18806349/"
-    },
-    {
-      nome: "Eric Bittencourt",
-      cargo: "Diretor de Pessoas",
-      foto: "lovable-uploads/foto_nova_eric_bittencourt.jpg",
-      linkedin: "https://www.linkedin.com/in/eric-bittencourt-grillo-0aa1423a6/"
-    },
-    {
-      nome: "Gustavo Fortes",
-      cargo: "Diretor de Prod. de Conteúdo e Head Macro",
-      foto: "lovable-uploads/gustavo-fortes.jpeg",
-      linkedin: "https://www.linkedin.com/in/gustavo-fortes-2b6723268/"
-    },
-    {
-      nome: "Gustavo Nigri",
-      cargo: "Diretor de Eventos",
-      foto: "lovable-uploads/2419f932-f36a-4656-8f56-f879a134088c.png",
-      linkedin: "https://www.linkedin.com/in/gustavo-camhaji-nigri-5086902a9/"
-    },
-    {
-      nome: "Henrique Parente",
-      cargo: "Diretor de Eventos",
-      foto: "lovable-uploads/henrique-parente.jpeg",
-      linkedin: "https://www.linkedin.com/in/henrique-parente-marquez-a71573268/"
-    },
-    {
-      nome: "Kaike Parcias",
-      cargo: "Diretor de Capacitação",
-      foto: "lovable-uploads/foto_nova_kaike_parcias.jpg",
-      linkedin: "https://www.linkedin.com/in/kaike-parcias-43122a38b/"
-    },
-    {
-      nome: "Pedro Svartman",
-      cargo: "Diretor de Prod. de Conteúdo",
-      foto: "lovable-uploads/3d7b26ce-fd2a-4d6f-acbc-0fb653e7b314.png",
-      linkedin: "https://www.linkedin.com/in/pedro-svartman-62b9b5364/"
-    }
-  ];
-
-  const associadosJuniors = [
-    {
-      nome: "Ana Beatriz Rosa",
-      cargo: "Eventos",
-      foto: "lovable-uploads/Ana Beatriz Rosa.jpeg",
-      linkedin: ""
-    },
-    {
-      nome: "Antonio Trezzi",
-      cargo: "Capacitação",
-      foto: "lovable-uploads/Antonio Trezzi.jpg",
-      linkedin: "https://www.linkedin.com/in/ant%C3%B4nio-trezzi-barcinski-4975763bb/"
-    },
-    {
-      nome: "Beatriz Toledano",
-      cargo: "Pessoas",
-      foto: "lovable-uploads/Beatriz Toledano.PNG",
-      linkedin: "https://www.linkedin.com/in/beatriz-toledano-165a6a427/"
-    },
-    {
-      nome: "Bernardo Barauna",
-      cargo: "Capacitação",
-      foto: "lovable-uploads/Bernardo Barauna.jpg",
-      linkedin: "https://www.linkedin.com/in/bernardo-a-barauna/"
-    },
-    {
-      nome: "Eduardo Hamawy",
-      cargo: "Prod. de Conteúdo",
-      foto: "lovable-uploads/Eduardo Hamawy (1).jpg",
-      linkedin: "https://www.linkedin.com/in/eduardo-hamawy-5327693b6/"
-    },
-    {
-      nome: "Felipe Iglesias",
-      cargo: "Prod. de Conteúdo",
-      foto: "lovable-uploads/Felipe Iglesias Teixeira.jpg",
-      linkedin: "https://www.linkedin.com/in/felipe-iglesias-teixeira-2765a1411/"
-    },
-    {
-      nome: "João Guimarães",
-      cargo: "Prod. de Conteúdo",
-      foto: "lovable-uploads/joao-guimaraes.jpeg",
-      linkedin: "https://www.linkedin.com/in/jo%C3%A3o-guimar%C3%A3es-543bb41aa/"
-    },
-    {
-      nome: "João Pessoa",
-      cargo: "Eventos",
-      foto: "lovable-uploads/joao-pessoa.jpeg",
-      linkedin: "https://www.linkedin.com/in/jo%C3%A3o-pedro-pessoa-a25337385/"
-    },
-    {
-      nome: "Leonardo Szwarcwald",
-      cargo: "Pessoas",
-      foto: "lovable-uploads/Leonardo Szwarcwald.jpeg",
-      linkedin: "https://www.linkedin.com/in/leonardo-szwarcwald-a09642413/"
-    },
-    {
-      nome: "Letícia Virgini",
-      cargo: "Pessoas",
-      foto: "lovable-uploads/Letícia Virgini.jpg",
-      linkedin: "https://www.linkedin.com/in/let%C3%ADcia-virgini-b4a803426/"
-    },
-    {
-      nome: "Maria Clara Torres",
-      cargo: "Prod. de Conteúdo",
-      foto: "lovable-uploads/Maria Clara Torres.jpg",
-      linkedin: "https://www.linkedin.com/in/maria-clara-veloso-torres-2997b8426/"
-    },
-    {
-      nome: "Miguel Pessoa",
-      cargo: "Capacitação",
-      foto: "lovable-uploads/Miguel Pessoa.jpg",
-      linkedin: "https://www.linkedin.com/in/miguel-de-vincenzi-pessoa-15392a376/"
-    },
-    {
-      nome: "Pedro Rocha",
-      cargo: "Capacitação",
-      foto: "lovable-uploads/Pedro rocha.jpeg",
-      linkedin: "https://www.linkedin.com/in/pedro-azera-gon%C3%A7alves-da-rocha-19bb00412/"
-    },
-    {
-      nome: "Pietro Maiolino",
-      cargo: "Pessoas",
-      foto: "lovable-uploads/pietro-maiolino.jpeg",
-      linkedin: "https://www.linkedin.com/in/pietro-maiolino-b84a953a8/"
-    },
-    {
-      nome: "Rodrigo Mambrini",
-      cargo: "Prod. de Conteúdo",
-      foto: "lovable-uploads/rodrigo-mambrini.jpeg",
-      linkedin: "https://www.linkedin.com/in/rodrigomambrinif/"
-    },
-    {
-      nome: "Rodrigo Quiroga",
-      cargo: "Eventos",
-      foto: "lovable-uploads/Rodrigo_Quiroga_IMG_2655.PNG",
-      linkedin: "https://www.linkedin.com/in/rodrigo-quiroga-6b760b374/"
-    },
-    {
-      nome: "Sofia Paiva",
-      cargo: "Eventos",
-      foto: "lovable-uploads/Sofia Paiva.jpg",
-      linkedin: "https://www.linkedin.com/in/sofia-paiva-1946bb373/"
-    },
-    {
-      nome: "Thomaz Aguiar",
-      cargo: "Prod. de Conteúdo",
-      foto: "lovable-uploads/Thomaz Aguiar.jpeg",
-      linkedin: "https://www.linkedin.com/in/thomaz-aguiar-096040426/"
-    },
-  ];
-
-  const MembroCard = ({ membro }: { membro: { nome: string; cargo: string; foto: string; linkedin?: string } }) => (
+  const MembroCard = ({ membro }: { membro: Membro }) => (
     <Card className="border-0 shadow-none hover-scale text-center bg-transparent">
       <CardContent className="p-4">
         <div className="mb-6">
-          {/* Alterando o src da imagem aqui também */}
           <img 
-            src={`${import.meta.env.BASE_URL}${membro.foto}`} 
+            src={membro.foto} 
             alt={membro.nome}
             className="w-64 h-64 rounded-full mx-auto object-cover object-center mb-4"
           />
@@ -214,8 +64,8 @@ const Equipe = () => {
       <Header />
       <main className="pt-20">
         <PageHeader 
-          title="Nossa Equipe"
-          subtitle="Conheça os membros dedicados da Liga de Mercado Financeiro da PUC-Rio"
+          title={geral.equipe.titulo}
+          subtitle={geral.equipe.subtitulo}
         />
         
         <section className="py-20 bg-white">

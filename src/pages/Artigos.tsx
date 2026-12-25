@@ -3,6 +3,7 @@ import Footer from '@/components/Footer';
 import PageHeader from '@/components/PageHeader';
 import { Card, CardContent } from '@/components/ui/card';
 import { ExternalLink, User, Calendar } from 'lucide-react';
+import geral from '@/content/geral.json';
 
 interface Artigo {
   titulo: string;
@@ -43,8 +44,8 @@ const Artigos = () => {
       <Header />
       <main className="pt-20">
         <PageHeader 
-          title="Artigos"
-          subtitle="Análises e insights sobre o mercado financeiro escritos pelos membros da Liga"
+          title={geral.artigos.titulo}
+          subtitle={geral.artigos.subtitulo}
         />
         
         <section className="py-20 bg-background">

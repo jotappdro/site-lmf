@@ -1,3 +1,5 @@
+import geral from '@/content/geral.json';
+
 const PageHeader = ({ 
   title, 
   subtitle 
@@ -10,9 +12,8 @@ const PageHeader = ({
       {/* Background Image */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        // CAMINHO DA IMAGEM CORRIGIDO
         style={{
-          backgroundImage: `url(${import.meta.env.BASE_URL}lovable-uploads/9ca7c56e-b50b-4fec-a89a-be7ddf646991.png)`
+          backgroundImage: `url("${geral.foto_topo}")`
         }}
       >
         {/* Overlay for better text readability */}

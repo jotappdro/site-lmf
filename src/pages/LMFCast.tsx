@@ -2,8 +2,13 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Youtube } from 'lucide-react';
+import conteudo from '@/content/lmf-cast.json';
+import geral from '@/content/geral.json';
+import { linkDoPlayer } from '@/lib/conteudo';
 
 const LMFCast = () => {
+  const video = linkDoPlayer(conteudo.video ?? '');
+
   return (
     <div className="min-h-screen">
       <Header />
@@ -13,45 +18,43 @@ const LMFCast = () => {
             <div className="max-w-7xl mx-auto">
               <div className="text-center mb-16">
                 <h1 className="text-4xl font-bold text-financial-primary mb-4">
-                  LMF Cast
+                  {conteudo.titulo}
                 </h1>
                 <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-                  O podcast oficial da Liga de Mercado Financeiro PUC-Rio
+                  {conteudo.subtitulo}
                 </p>
               </div>
 
               <div className="grid lg:grid-cols-2 gap-12 items-center">
                 {/* Coluna Esquerda - Vídeo - Aumentado ainda mais */}
                 <div className="order-2 lg:order-1">
-                  <div className="aspect-video w-full max-w-4xl mx-auto lg:mx-0">
-                    <iframe
-                      src="https://www.youtube.com/embed/HiX3WzjPdAU?start=1"
-                      title="LMF Cast"
-                      className="w-full h-full rounded-lg shadow-lg"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                    ></iframe>
-                  </div>
+                  {video && (
+                    <div className="aspect-video w-full max-w-4xl mx-auto lg:mx-0">
+                      <iframe
+                        src={video}
+                        title="LMF Cast"
+                        className="w-full h-full rounded-lg shadow-lg"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowFullScreen
+                      ></iframe>
+                    </div>
+                  )}
                 </div>
 
                 {/* Coluna Direita - Texto e Links */}
                 <div className="order-1 lg:order-2">
                   <div className="text-gray-700 text-lg leading-relaxed mb-8">
-                    <p className="mb-4">
-                      O LMF Cast é o podcast oficial da Liga de Mercado Financeiro PUC-Rio.
-                    </p>
-                    <p className="mb-4">
-                      Abordando os mais variados temas do mercado financeiro, contamos com grandes nomes do mercado como: Gustavo Franco (ex-presidente Banco Central), Marcos Mollica (Opportunity), José Eduardo Araújo (Legacy), entre outros.
-                    </p>
-                    <p className="mb-8">
-                      Para ficar por dentro dos assuntos mais comentados do Mercado, ouça o LMF Cast no Youtube ou Spotify.
-                    </p>
+                    {(conteudo.paragrafos ?? []).map((paragrafo, i, todos) => (
+                      <p key={i} className={i === todos.length - 1 ? 'mb-8' : 'mb-4'}>
+                        {paragrafo}
+                      </p>
+                    ))}
                   </div>
 
                   {/* Ícones das Plataformas - Centralizados */}
                   <div className="flex justify-center space-x-6">
                     <a
-                      href="https://www.youtube.com/@ligademercadofinanceiropuc9171"
+                      href={geral.redes.youtube}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center justify-center w-12 h-12 bg-red-600 rounded-lg hover:bg-red-700 transition-colors group"
@@ -60,7 +63,7 @@ const LMFCast = () => {
                       <Youtube className="w-6 h-6 text-white group-hover:scale-110 transition-transform" />
                     </a>
                     <a
-                      href="https://open.spotify.com/show/2PyAm8MYxUzX4snUoroP2X"
+                      href={geral.redes.spotify}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center justify-center w-12 h-12 bg-green-600 rounded-lg hover:bg-green-700 transition-colors group"

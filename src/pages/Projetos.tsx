@@ -4,6 +4,7 @@ import Footer from '@/components/Footer';
 import { Card, CardContent } from '@/components/ui/card';
 import { Youtube, FileText, Mail } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import conteudo from '@/content/projetos.json';
 
 const Projetos = () => {
   return (
@@ -15,10 +16,10 @@ const Projetos = () => {
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-16">
                 <h1 className="text-4xl font-bold text-financial-primary mb-4">
-                  Nossos Projetos
+                  {conteudo.titulo}
                 </h1>
                 <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-                  Conheça as iniciativas da Liga de Mercado Financeiro da PUC-Rio
+                  {conteudo.subtitulo}
                 </p>
               </div>
 
@@ -32,7 +33,7 @@ const Projetos = () => {
                         LMF Cast
                       </h2>
                       <p className="text-gray-600 text-lg">
-                        Nosso podcast oficial com grandes nomes do mercado financeiro
+                        {conteudo.cast}
                       </p>
                     </CardContent>
                   </Card>
@@ -47,7 +48,7 @@ const Projetos = () => {
                         Artigos
                       </h2>
                       <p className="text-gray-600 text-lg">
-                        Análises e insights sobre o mercado financeiro
+                        {conteudo.artigos}
                       </p>
                     </CardContent>
                   </Card>
@@ -62,7 +63,7 @@ const Projetos = () => {
                         LMF Journal
                       </h2>
                       <p className="text-gray-600 text-lg">
-                        Nossa newsletter semanal com análises do mercado
+                        {conteudo.journal}
                       </p>
                     </CardContent>
                   </Card>
