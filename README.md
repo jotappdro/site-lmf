@@ -1,3 +1,32 @@
+# Site da LMF PUC-Rio
+
+Site: https://lmfpucrio.com
+
+## Como atualizar
+
+**Pelo painel (mais fácil):** https://app.pagescms.org/github/jotappdro/site-lmf/main
+
+**Manualmente, pelo GitHub:** abra o arquivo, clique no lápis, faça a mudança e clique em "Commit changes". O site atualiza em alguns minutos.
+
+| O que mudar | Adicionar | Mudar o que já existe |
+|---|---|---|
+| Artigos | [Artigos.tsx](src/pages/Artigos.tsx) | [artigos](src/content/artigos) |
+| Equipe | [Equipe.tsx](src/pages/Equipe.tsx) | [equipe](src/content/equipe) |
+| Alumni | [Alumni.tsx](src/pages/Alumni.tsx) | [alumni](src/content/alumni) |
+| Página inicial | | [inicio.json](src/content/inicio.json) |
+| SMF | | [smf.json](src/content/smf.json) |
+| Competições | | [competicoes.json](src/content/competicoes.json) |
+| Projetos | | [projetos.json](src/content/projetos.json) |
+| LMF Cast | | [lmf-cast.json](src/content/lmf-cast.json) |
+| LMF Journal | | [lmf-journal.json](src/content/lmf-journal.json) |
+| Rodapé, redes e topo das páginas | | [geral.json](src/content/geral.json) |
+
+PDFs ficam em [public/pdfs](public/pdfs). Capas e fotos enviadas manualmente ficam em [public/lovable-uploads](public/lovable-uploads).
+
+O que for adicionado manualmente em Artigos.tsx, Equipe.tsx ou Alumni.tsx aparece no site, mas não na lista do painel.
+
+---
+
 # Welcome to your Lovable project
 
 ## Project info

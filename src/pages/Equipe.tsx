@@ -5,6 +5,33 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Linkedin } from 'lucide-react';
 import geral from '@/content/geral.json';
 
+// JEITO MANUAL: cole o bloco da pessoa nova no grupo dela, como antes.
+// Para mudar alguém que já está no site, abra o arquivo da pessoa em src/content/equipe.
+const gestaoManual: MembroManual[] = [
+  // {
+  //   nome: "Nome da pessoa",
+  //   cargo: "Cargo",
+  //   foto: "/lovable-uploads/nome-da-foto.jpg",
+  //   linkedin: "https://www.linkedin.com/in/..."
+  // },
+];
+
+const associadosSeniorsManual: MembroManual[] = [
+];
+
+const associadosJuniorsManual: MembroManual[] = [
+];
+
+// Usado também na página Alumni, onde a equipe aparece sozinha.
+export const equipeManual = () => [...gestaoManual, ...associadosSeniorsManual, ...associadosJuniorsManual];
+
+interface MembroManual {
+  nome: string;
+  cargo: string;
+  foto: string;
+  linkedin?: string;
+}
+
 interface Membro {
   nome: string;
   cargo: string;
@@ -14,7 +41,7 @@ interface Membro {
   linkedin?: string;
 }
 
-// Cada pessoa é um arquivo em src/content/equipe, editado pelo painel (.pages.yml).
+// JEITO DO PAINEL: cada pessoa é um arquivo em src/content/equipe.
 const membros = Object.values(
   import.meta.glob<Membro>('../content/equipe/*.json', { eager: true, import: 'default' })
 );
@@ -24,11 +51,11 @@ const Equipe = () => {
     membros
       .filter((m) => m.grupo === grupo)
       .sort((a, b) => (a.ordem ?? 99) - (b.ordem ?? 99) || a.nome.localeCompare(b.nome));
-  const gestao = doGrupo('Gestão');
-  const associadosSeniors = doGrupo('Associados Sêniors');
-  const associadosJuniors = doGrupo('Associados Júniors');
+  const gestao = [...doGrupo('Gestão'), ...gestaoManual];
+  const associadosSeniors = [...doGrupo('Associados Sêniors'), ...associadosSeniorsManual];
+  const associadosJuniors = [...doGrupo('Associados Júniors'), ...associadosJuniorsManual];
 
-  const MembroCard = ({ membro }: { membro: Membro }) => (
+  const MembroCard = ({ membro }: { membro: MembroManual }) => (
     <Card className="border-0 shadow-none hover-scale text-center bg-transparent">
       <CardContent className="p-4">
         <div className="mb-6">

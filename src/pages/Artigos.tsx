@@ -5,6 +5,28 @@ import { Card, CardContent } from '@/components/ui/card';
 import { ExternalLink, User, Calendar } from 'lucide-react';
 import geral from '@/content/geral.json';
 
+interface ArtigoManual {
+  id?: number;
+  titulo: string;
+  autor: string;
+  data: string;
+  capa: string;
+  pdfUrl: string;
+}
+
+// JEITO MANUAL: cole aqui dentro o bloco do artigo novo, como antes. A data é a que vai aparecer no site.
+// Para mudar um artigo que já existe, abra o arquivo dele em src/content/artigos.
+const artigosManuais: ArtigoManual[] = [
+  // {
+  //   id: 18,
+  //   titulo: "Título do artigo",
+  //   autor: "Nome do autor",
+  //   data: "2027-01-15",
+  //   capa: "/lovable-uploads/nome-da-capa.png",
+  //   pdfUrl: "/pdfs/nome-do-artigo.pdf"
+  // },
+];
+
 interface Artigo {
   titulo: string;
   autor: string;
@@ -13,12 +35,15 @@ interface Artigo {
   pdf: string;
 }
 
-// Cada artigo é um arquivo em src/content/artigos, editado pelo painel (.pages.yml).
+// JEITO DO PAINEL: cada artigo é um arquivo em src/content/artigos.
 const arquivos = import.meta.glob<Artigo>('../content/artigos/*.json', {
   eager: true,
   import: 'default',
 });
-const artigos = Object.entries(arquivos).map(([arquivo, artigo]) => ({ id: arquivo, ...artigo }));
+const artigos = [
+  ...artigosManuais.map(({ pdfUrl, ...artigo }, i) => ({ ...artigo, id: `manual-${i}`, pdf: pdfUrl })),
+  ...Object.entries(arquivos).map(([arquivo, artigo]) => ({ id: arquivo, ...artigo })),
+];
 
 const Artigos = () => {
   // Sort articles by date (most recent first)

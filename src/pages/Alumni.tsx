@@ -4,29 +4,51 @@ import Footer from '@/components/Footer';
 import PageHeader from '@/components/PageHeader';
 import { Linkedin } from 'lucide-react';
 import geral from '@/content/geral.json';
+import { equipeManual } from './Equipe';
 
 interface Pessoa {
   nome: string;
   linkedin?: string;
 }
 
-// Cada pessoa é um arquivo em src/content, editado pelo painel (.pages.yml).
-const cadastrados = Object.values(
+// JEITO MANUAL: cole aqui dentro o bloco da pessoa nova, como antes. O site coloca em ordem alfabética.
+// Para mudar alguém que já está no site, abra o arquivo da pessoa em src/content/alumni.
+const alumniManual: Pessoa[] = [
+  // {
+  //   nome: "Nome da pessoa",
+  //   linkedin: "https://www.linkedin.com/in/..."
+  // },
+];
+
+// JEITO DO PAINEL: cada pessoa é um arquivo em src/content/alumni.
+const doPainel = Object.values(
   import.meta.glob<Pessoa>('../content/alumni/*.json', { eager: true, import: 'default' })
 );
-const equipe = Object.values(
-  import.meta.glob<Pessoa>('../content/equipe/*.json', { eager: true, import: 'default' })
-);
+const equipe: Pessoa[] = [
+  ...Object.values(import.meta.glob<Pessoa>('../content/equipe/*.json', { eager: true, import: 'default' })),
+  ...equipeManual(),
+];
 
 const chave = (texto?: string) => (texto ?? '').trim().toLowerCase().replace(/\/+$/, '');
 const mesmaPessoa = (a: Pessoa, b: Pessoa) =>
   chave(a.nome) === chave(b.nome) || (!!chave(a.linkedin) && chave(a.linkedin) === chave(b.linkedin));
 
+const cadastrados = [
+  ...doPainel,
+  ...alumniManual.filter((pessoa) => !doPainel.some((outra) => mesmaPessoa(pessoa, outra))),
+];
+
 // Quem está na equipe entra aqui sozinho, sem repetir quem já está cadastrado no Alumni.
 const alumni = [
   ...cadastrados,
   ...equipe.filter((membro) => !cadastrados.some((pessoa) => mesmaPessoa(membro, pessoa))),
-].sort((a, b) => a.nome.localeCompare(b.nome));
+]
+  // Quem está sem LinkedIn no Alumni usa o que está na Equipe.
+  .map((pessoa) => ({
+    ...pessoa,
+    linkedin: pessoa.linkedin || equipe.find((membro) => mesmaPessoa(membro, pessoa))?.linkedin,
+  }))
+  .sort((a, b) => a.nome.localeCompare(b.nome));
 
 const Alumni = () => {
   return (
