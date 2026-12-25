@@ -130,8 +130,8 @@ content:
         label: Grupo
         type: select
         required: true
-        description: "Quem está na equipe aparece no Alumni sozinho. Quando alguém sair da Liga, não exclua: escolha Saiu da Liga, e a pessoa fica só no Alumni."
-        options: { values: [Gestão, Associados Sêniors, Associados Júniors, Saiu da Liga] }
+        description: "Quem entra na equipe vai para o Alumni sozinho, em cerca de um minuto. Se sair da Liga, pode excluir daqui: a pessoa continua no Alumni."
+        options: { values: [Gestão, Associados Sêniors, Associados Júniors] }
       - name: foto
         label: Foto
         type: image
@@ -167,7 +167,7 @@ content:
         label: Nome
         type: string
         required: true
-        description: "Só para ex-associados que não estão em Equipe. O site coloca em ordem alfabética sozinho."
+        description: "Quem entra em Equipe aparece aqui sozinho. O site coloca em ordem alfabética."
       - name: linkedin
         label: LinkedIn
         type: string
