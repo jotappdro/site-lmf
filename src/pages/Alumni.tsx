@@ -5,13 +5,28 @@ import PageHeader from '@/components/PageHeader';
 import { Linkedin } from 'lucide-react';
 import geral from '@/content/geral.json';
 
-// Cada pessoa é um arquivo em src/content/alumni, editado pelo painel (.pages.yml).
-const alumni = Object.values(
-  import.meta.glob<{ nome: string; linkedin?: string }>('../content/alumni/*.json', {
-    eager: true,
-    import: 'default',
-  })
-).sort((a, b) => a.nome.localeCompare(b.nome));
+interface Pessoa {
+  nome: string;
+  linkedin?: string;
+}
+
+// Cada pessoa é um arquivo em src/content, editado pelo painel (.pages.yml).
+const cadastrados = Object.values(
+  import.meta.glob<Pessoa>('../content/alumni/*.json', { eager: true, import: 'default' })
+);
+const equipe = Object.values(
+  import.meta.glob<Pessoa>('../content/equipe/*.json', { eager: true, import: 'default' })
+);
+
+const chave = (texto?: string) => (texto ?? '').trim().toLowerCase().replace(/\/+$/, '');
+const mesmaPessoa = (a: Pessoa, b: Pessoa) =>
+  chave(a.nome) === chave(b.nome) || (!!chave(a.linkedin) && chave(a.linkedin) === chave(b.linkedin));
+
+// Quem está na equipe entra aqui sozinho, sem repetir quem já está cadastrado no Alumni.
+const alumni = [
+  ...cadastrados,
+  ...equipe.filter((membro) => !cadastrados.some((pessoa) => mesmaPessoa(membro, pessoa))),
+].sort((a, b) => a.nome.localeCompare(b.nome));
 
 const Alumni = () => {
   return (
