@@ -1,0 +1,71 @@
+media:
+  - name: capas
+    label: Capas dos artigos
+    icon: Image01
+    input: public/capas-artigos
+    output: /capas-artigos
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 5MB
+  - name: pdfs
+    label: PDFs dos artigos
+    icon: File01
+    input: public/pdfs
+    output: /pdfs
+    extensions: [pdf]
+    rename: safe
+    maxsize: 20MB
+
+settings:
+  commit:
+    identity: user
+
+content:
+  - name: artigos
+    label: Artigos
+    icon: News01
+    type: collection
+    path: src/content/artigos
+    format: json
+    filename: '{primary}.json'
+    subfolders: false
+    create:
+      label: Adicionar artigo
+    view:
+      primary: titulo
+      fields: [titulo, autor, data]
+      sort: [data, titulo]
+      search: [titulo, autor]
+      default:
+        sort: data
+        order: desc
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: autor
+        label: Autor
+        description: Se for mais de uma pessoa, separe com vírgula e "e".
+        type: string
+        required: true
+      - name: data
+        label: Data de publicação
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: capa
+        label: Capa
+        description: Imagem deitada (horizontal), em JPG, PNG ou WebP, com até 5 MB.
+        type: image
+        required: true
+        options:
+          media: capas
+      - name: pdf
+        label: PDF do artigo
+        description: Só PDF, com até 20 MB.
+        type: file
+        required: true
+        options:
+          media: pdfs
